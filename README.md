@@ -2,11 +2,11 @@
   <tr>
         </td>
       <td width="25%" valign="top" align="center">
-      <img src="images/login_screen_image.jpeg" width="100%" alt="Login Screen"/>
+      <img src="images/login_screen_image.PNG" width="100%" alt="Login Screen"/>
       <p><b>Login Screen</b></p>
     </td>
       <td width="25%" valign="top" align="center">
-      <img src="images/Signup_screen.PNG" width="100%" alt="Signup screen"/>
+      <img src="images/Signup_screen_image.PNG" width="100%" alt="Signup screen"/>
       <p><b>Signup_screen</b></p>
     </td>
     <td width="25%" valign="top" align="center">
