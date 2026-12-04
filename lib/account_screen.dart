@@ -138,11 +138,7 @@ class LogoutButton extends StatelessWidget {
             left: 20,
             top: 0,
             bottom: 0,
-            child: Icon(
-              Icons.logout,
-              color: Color(0xff53B175),
-              size: 25,
-            ),
+            child: Icon(Icons.logout, color: Color(0xff53B175), size: 25,),
           ),
 
           // Text in the center
