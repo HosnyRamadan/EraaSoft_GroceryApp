@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:carousel_slider/carousel_slider.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
@@ -11,7 +12,7 @@ class HomeScreen extends StatelessWidget {
           padding: EdgeInsetsGeometry.symmetric(horizontal: 20),
           child: Column(
             children: [
-              SizedBox(height: 40,),
+          //    SizedBox(height: 40),
               /*1 Carrot Photo */
               Image.asset('assets/Group.png', height: 30),
               SizedBox(height: 8),
@@ -52,6 +53,8 @@ class HomeScreen extends StatelessWidget {
                 ),
               ),
               SizedBox(height: 15),
+              HomeSlider(),
+              SizedBox(height: 15),
               /*4  Exclusive Offer    See all*/
               Row(
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -75,103 +78,100 @@ class HomeScreen extends StatelessWidget {
                 ],
               ),
 
-         SizedBox(height: 10),
-         SizedBox(
-  height: 270,
-  child: ListView.builder(
-    scrollDirection: Axis.horizontal,
+              SizedBox(height: 10),
+              SizedBox(
+                height: 270,
+                child: ListView.builder(
+                  scrollDirection: Axis.horizontal,
 
-    itemCount: 2,
+                  itemCount: 2,
 
-    itemBuilder: (context, item) {
-      return Container(
-        margin: EdgeInsets.only(right: 15),
+                  itemBuilder: (context, item) {
+                    return Container(
+                      margin: EdgeInsets.only(right: 15),
 
-        decoration: BoxDecoration(
-          borderRadius: BorderRadius.circular(17),
-          border: Border.all(
-            color: Color(0xffE2E2E2),
-          ),
-        ),
-
-        height: 249,
-        width: 174,
-
-        child: Padding(
-          padding: const EdgeInsets.all(15),
-
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-
-            children: [
-              Image.asset(
-  item == 0 ? 'assets/apple.png' : 'assets/banana.png',
-  width: 110,
-  height: 62,
-  fit: BoxFit.contain,
-),
-
-              SizedBox(height: 33.9),
-
-              Text(item==0?
-                "Red Apple":"Organic Bananas",
-                style: TextStyle(
-                  color: Color(0xff181725),
-                  fontSize: 16,
-                  fontWeight: FontWeight.w400,
-                ),
-              ),
-
-              Text(item==0?
-                "1kg, Priceg":"7pcs, Priceg",
-                style: TextStyle(
-                  color: Color(0xff7C7C7C),
-                  fontSize: 14,
-                  fontWeight: FontWeight.w400,
-                ),
-              ),
-
-              SizedBox(height: 20),
-
-              Row(
-                children: [
-                  Text(item==0?
-                    "\$4.99":"\$4.97",
-                    style: TextStyle(
-                      color: Color(0xff181725),
-                      fontSize: 18,
-                      fontWeight: FontWeight.w600,
-                    ),
-                  ),
-
-                  Spacer(),
-
-                  Container(
-                    height: 46,
-                    width: 46,
-
-                    decoration: BoxDecoration(
-                      color: Color(0xff53B175),
-                      borderRadius: BorderRadius.circular(17),
-                    ),
-
-                    child: Center(
-                      child: Icon(
-                        Icons.add,
-                        color: Colors.white,
+                      decoration: BoxDecoration(
+                        borderRadius: BorderRadius.circular(17),
+                        border: Border.all(color: Color(0xffE2E2E2)),
                       ),
-                    ),
-                  ),
-                ],
+
+                      height: 249,
+                      width: 174,
+
+                      child: Padding(
+                        padding: const EdgeInsets.all(15),
+
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+
+                          children: [
+                            Image.asset(
+                              item == 0
+                                  ? 'assets/apple.png'
+                                  : 'assets/banana.png',
+                              width: 110,
+                              height: 62,
+                              fit: BoxFit.contain,
+                            ),
+
+                            SizedBox(height: 33.9),
+
+                            Text(
+                              item == 0 ? "Red Apple" : "Organic Bananas",
+                              style: TextStyle(
+                                color: Color(0xff181725),
+                                fontSize: 16,
+                                fontWeight: FontWeight.w400,
+                              ),
+                            ),
+
+                            Text(
+                              item == 0 ? "1kg, Priceg" : "7pcs, Priceg",
+                              style: TextStyle(
+                                color: Color(0xff7C7C7C),
+                                fontSize: 14,
+                                fontWeight: FontWeight.w400,
+                              ),
+                            ),
+
+                            SizedBox(height: 20),
+
+                            Row(
+                              children: [
+                                Text(
+                                  item == 0 ? "\$4.99" : "\$4.97",
+                                  style: TextStyle(
+                                    color: Color(0xff181725),
+                                    fontSize: 18,
+                                    fontWeight: FontWeight.w600,
+                                  ),
+                                ),
+
+                                Spacer(),
+
+                                Container(
+                                  height: 46,
+                                  width: 46,
+
+                                  decoration: BoxDecoration(
+                                    color: Color(0xff53B175),
+                                    borderRadius: BorderRadius.circular(17),
+                                  ),
+
+                                  child: Center(
+                                    child: Icon(Icons.add, color: Colors.white),
+                                  ),
+                                ),
+                              ],
+                            ),
+                          ],
+                        ),
+                      ),
+                    );
+                  },
+                ),
               ),
-            ],
-          ),
-        ),
-      );
-    },
-  ),
-),
-             
+
               /*6  Best Selling    See all*/
               SizedBox(height: 10),
               Row(
@@ -195,69 +195,103 @@ class HomeScreen extends StatelessWidget {
                   ),
                 ],
               ),
-                       SizedBox(height: 10),
-            /*7 Pizza    rice */
-         SizedBox(
-           height: 105,
-         
-           child: ListView.builder(
-             scrollDirection: Axis.horizontal,
-           
-             itemCount: 2,
-           
-             itemBuilder: (context, item) {
-               return Container(
-                 height: 105,
-                 width: 249,
-               margin: EdgeInsets.only(right: 15),
-                 decoration: BoxDecoration(
-                   color: item == 0 ?  Color(0xffF8A44C) : Color(0xff53B175),
-                   borderRadius: BorderRadius.circular(18),
-                   border: Border.all(
-                     color: Color.fromARGB(255, 214, 124, 124),
-                   ),
-                 ),
-           
-   
-           
-                 child: Padding(
-                   padding: const EdgeInsets.all(15),
-           
-                   child: Row(
-                   //  crossAxisAlignment: CrossAxisAlignment.start,
-           
-                     children: [
-                       Image.asset(
-           item == 0 ? 'assets/pizza.png' : 'assets/rice.png',
-           ),
-           
-                       SizedBox(width: 15),
-           
-                       Text(item==0?
-                         "Pulses":"Rice",
-                         style: TextStyle(
-                           color: Color(0xff3E423F),
-                           fontSize: 20,
-                           fontWeight: FontWeight.w600,
-                         ),
-                       ),
-              
-                     ],
-                     
-                   ),
-                  
-                 ),
-                 
-               );
-             },
-           ),
-         )
-             
+              SizedBox(height: 10),
+              /*7 Pizza    rice */
+              SizedBox(
+                height: 105,
+
+                child: ListView.builder(
+                  scrollDirection: Axis.horizontal,
+
+                  itemCount: 2,
+
+                  itemBuilder: (context, item) {
+                    return Container(
+                      height: 105,
+                      width: 249,
+                      margin: EdgeInsets.only(right: 15),
+                      decoration: BoxDecoration(
+                        color: item == 0
+                            ? Color(0xffF8A44C)
+                            : Color(0xff53B175),
+                        borderRadius: BorderRadius.circular(18),
+                        border: Border.all(
+                          color: Color.fromARGB(255, 214, 124, 124),
+                        ),
+                      ),
+
+                      child: Padding(
+                        padding: const EdgeInsets.all(15),
+
+                        child: Row(
+                          //  crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Image.asset(
+                              item == 0
+                                  ? 'assets/pizza.png'
+                                  : 'assets/rice.png',
+                            ),
+
+                            SizedBox(width: 15),
+
+                            Text(
+                              item == 0 ? "Pulses" : "Rice",
+                              style: TextStyle(
+                                color: Color(0xff3E423F),
+                                fontSize: 20,
+                                fontWeight: FontWeight.w600,
+                              ),
+                            ),
+                          ],
+                        ),
+                      ),
+                    );
+                  },
+                ),
+              ),
             ],
           ),
-          
         ),
       ),
+    );
+  }
+}
+
+
+List<String> internetImages = [
+    'https://picsum.photos/400/300',
+  'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=400',
+  'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400',
+  'https://docs.flutter.dev/assets/images/dash/dash-fainting.gif',
+
+];
+
+
+class HomeSlider extends StatelessWidget {
+  const HomeSlider({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return CarouselSlider(
+      options: CarouselOptions(height: 150.0, autoPlay: true,viewportFraction: 0.5
+      ,autoPlayCurve: Curves.bounceIn),
+      items: internetImages.map((i) {
+        return Builder(
+          builder: (BuildContext context) {
+            return Container(
+              width: MediaQuery.of(context).size.width,
+              margin: EdgeInsets.symmetric(horizontal: 5.0),
+              decoration: BoxDecoration(
+                borderRadius: BorderRadius.circular(20),
+                image: DecorationImage(image: Image.network(i).image ,fit:BoxFit.cover) ,
+    
+              ),
+              
+              
+            );
+          },
+        );
+      }).toList(),
     );
   }
 }
