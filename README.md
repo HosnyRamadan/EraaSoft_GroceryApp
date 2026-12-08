@@ -1,18 +1,20 @@
 
 <table width="100%">
-  <tr>
-      <td width="20%" align="center">
-      <img src="images/Spalsh_screen_image.PNG" width="100%">
-      <p><b>Splash Screen</b></p>
-    </td>
-    <td width="20%" align="center">
-      <img src="images/Welcome_screen_image.PNG" width="100%">
-      <p><b>Welcome Screen</b></p>
-    </td>
+      </td>
     <td width="20%" align="center">
       <img src="images/Homw_screen_with_Slider_image.PNG" width="100%">
       <p><b>Home Screen with Slider</b></p>
     </td>
+      </td>
+    <td width="20%" align="center">
+      <img src="images/Welcome_screen_image.PNG" width="100%">
+      <p><b>Welcome Screen</b></p>
+  <tr>
+      <td width="20%" align="center">
+      <img src="images/Spalsh_screen_image.PNG" width="100%">
+      <p><b>Splash Screen</b></p>
+
+
   </tr>
     <td width="20%" align="center">
       <img src="images/login_screen_image.PNG" width="100%">
