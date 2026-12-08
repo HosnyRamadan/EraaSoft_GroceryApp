@@ -9,10 +9,11 @@
     <td width="20%" align="center">
       <img src="images/Welcome_screen_image.PNG" width="100%">
       <p><b>Welcome Screen</b></p>
-  <tr>
-      <td width="20%" align="center">
+     <td width="20%" align="center">
       <img src="images/Spalsh_screen_image.PNG" width="100%">
       <p><b>Splash Screen</b></p>
+  <tr>
+
 
 
   </tr>
