@@ -1,4 +1,4 @@
-import 'package:eraa_soft_grocery_app/home_screen.dart';
+import 'package:eraa_soft_grocery_app/welcome_screen.dart';
 import 'package:flutter/material.dart';
 
 class SplashScreen extends StatefulWidget {
@@ -17,10 +17,10 @@ class _SplashScreenState extends State<SplashScreen> {
   }
 
   void nextPage() {
-    Future.delayed(const Duration(seconds: 20), () {
-      Navigator.push(
+    Future.delayed(const Duration(seconds: 3), () {
+      Navigator.pushReplacement(
         context,
-        MaterialPageRoute(builder: (context) => HomeScreen()),
+        MaterialPageRoute(builder: (context) => WelcomeScreen()),
       );
     });
   }

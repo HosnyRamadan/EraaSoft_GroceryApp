@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'login_screen.dart';
 
 class WelcomeScreen extends StatelessWidget {
   const WelcomeScreen({super.key});
@@ -38,7 +39,7 @@ class WelcomeScreen extends StatelessWidget {
                 "Ger your groceries in as fast as one hour",
                   
                   style: TextStyle(
-                    color: Color(0xffFCFCFCB2),
+                    color: Color(0xfffcfcfcb2),
                     fontSize: 16,
                     fontWeight: FontWeight.w400,
                   ),
@@ -50,20 +51,26 @@ class WelcomeScreen extends StatelessWidget {
                                       /* 7  Get Started Button  */
                       Padding(
                         padding: const EdgeInsets.symmetric(horizontal: 30.5),
-                        child: Container(
-                            decoration: BoxDecoration(
-                                borderRadius:BorderRadius.circular(19),
-                                color: Color(0xff53B175),
-                            
-                            ),
-                            width: 364,
-                            height:67 ,
-                            child: Center(child:  Text("Get Started",
-                            style: TextStyle(
-                            fontSize: 18,
-                            fontWeight: FontWeight(600) ,
-                            color: Color(0xffFFF9FF),
-                          ))),
+                        child: 
+                        InkWell(
+                          onTap: () =>Navigator.pushReplacement( context,
+        MaterialPageRoute(builder: (context) =>LoginScreen()),
+                                ),
+                          child: Container(
+                              decoration: BoxDecoration(
+                                  borderRadius:BorderRadius.circular(19),
+                                  color: Color(0xff53B175),
+                              
+                              ),
+                              width: 364,
+                              height:67 ,
+                              child: Center(child:  Text("Get Started",
+                              style: TextStyle(
+                              fontSize: 18,
+                              fontWeight: FontWeight(600) ,
+                              color: Color(0xffFFF9FF),
+                            ))),
+                          ),
                         ),
                       ),
                        SizedBox(height: 74,),

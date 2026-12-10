@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:carousel_slider/carousel_slider.dart';
+import 'package:smooth_page_indicator/smooth_page_indicator.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
@@ -267,31 +268,57 @@ List<String> internetImages = [
 ];
 
 
-class HomeSlider extends StatelessWidget {
+class HomeSlider extends StatefulWidget {
   const HomeSlider({super.key});
 
   @override
+  State<HomeSlider> createState() => _HomeSliderState();
+}
+
+class _HomeSliderState extends State<HomeSlider> {
+  int pageviewnumber = 0 ; 
+  @override
   Widget build(BuildContext context) {
-    return CarouselSlider(
-      options: CarouselOptions(height: 150.0, autoPlay: true,viewportFraction: 0.5
-      ,autoPlayCurve: Curves.bounceIn),
-      items: internetImages.map((i) {
-        return Builder(
-          builder: (BuildContext context) {
-            return Container(
-              width: MediaQuery.of(context).size.width,
-              margin: EdgeInsets.symmetric(horizontal: 5.0),
-              decoration: BoxDecoration(
-                borderRadius: BorderRadius.circular(20),
-                image: DecorationImage(image: Image.network(i).image ,fit:BoxFit.cover) ,
-    
-              ),
-              
-              
-            );
-          },
-        );
-      }).toList(),
+    return Stack(
+      alignment: Alignment.bottomCenter,
+      children: [
+      
+        CarouselSlider(
+        options: CarouselOptions(height: 150.0, autoPlay: true,viewportFraction: 0.8
+        ,autoPlayCurve: Curves.bounceIn , reverse: true, onPageChanged: (index, reason) => setState(() {
+        pageviewnumber=index  ;
+        }),),
+        items: internetImages.map((i) {
+          return Builder(
+            builder: (BuildContext context) {
+              return Container(
+                width: MediaQuery.of(context).size.width,
+                margin: EdgeInsets.symmetric(horizontal: 5.0),
+                decoration: BoxDecoration(
+                  borderRadius: BorderRadius.circular(20),
+                  image: DecorationImage(image: Image.network(i).image ,fit:BoxFit.cover) ,
+      
+                ),
+                
+                
+              );
+            },
+          );
+        }).toList(),
+      ),
+Padding(
+  padding: const EdgeInsets.only(bottom: 8),
+  child: AnimatedSmoothIndicator(    
+     activeIndex: pageviewnumber,    
+     count: internetImages.length,    
+     effect: JumpingDotEffect(
+       dotColor:Colors.white,
+       activeDotColor:  Color(0xff53B175)
+     ), 
+  ),
+)
+      ],
+ 
     );
   }
 }
