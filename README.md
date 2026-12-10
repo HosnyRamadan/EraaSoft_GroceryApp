@@ -12,6 +12,12 @@
      <td width="20%" align="center">
       <img src="images/Spalsh_screen_image.PNG" width="100%">
       <p><b>Splash Screen</b></p>
+       <td width="20%" align="center">
+      <img src="images/HomeScreen_with_Slider_dots.PNG" width="100%">
+      <p><b>HomeScreen with Slider dots</b></p>
+     <td width="20%" align="center">
+      <img src="images/Counter_State_Screen.PNG" width="100%">
+      <p><b>Counter State Screen</b></p>
   <tr>
 
 
