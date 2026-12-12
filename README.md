@@ -7,8 +7,8 @@
     </td>
       </td>
     <td width="20%" align="center">
-      <img src="images/Welcome_screen_image.PNG" width="100%">
-      <p><b>Welcome Screen</b></p>
+      <img src="images/Counter_State_Screen.PNG" width="100%">
+      <p><b>Counter Screen</b></p>
      <td width="20%" align="center">
       <img src="images/liquid_screen_image.PNG" width="100%">
       <p><b>Liquid Screen </b></p>
