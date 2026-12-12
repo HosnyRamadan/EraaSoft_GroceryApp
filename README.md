@@ -1,5 +1,24 @@
 
 <table width="100%">
+            </td>
+       <td width="20%" align="center">
+      <img src="images/HomeScreen_with_Slider_dots.PNG" width="100%">
+      <p><b>Home  with Slider dots</b></p>
+    </td>
+      </td>
+    <td width="20%" align="center">
+      <img src="images/Welcome_screen_image.PNG" width="100%">
+      <p><b>Welcome Screen</b></p>
+     <td width="20%" align="center">
+      <img src="images/liquid_screen_image.PNG" width="100%">
+      <p><b>Liquid Screen </b></p>
+       <td width="20%" align="center">
+      <img src="images/checkout_screen_image.PNG" width="100%">
+      <p><b>Checkout Screen </b></p>
+     <td width="20%" align="center">
+      <img src="images/order_screen_image.PNG" width="100%">
+      <p><b>Counter Order Screen</b></p>
+  <tr>
       </td>
     <td width="20%" align="center">
       <img src="images/Homw_screen_with_Slider_image.PNG" width="100%">
