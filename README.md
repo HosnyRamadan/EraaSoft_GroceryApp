@@ -17,7 +17,7 @@
       <p><b>Checkout Screen </b></p>
      <td width="20%" align="center">
       <img src="images/order_screen_image.PNG" width="100%">
-      <p><b>Counter Order Screen</b></p>
+      <p><b> Order Screen</b></p>
   <tr>
       </td>
     <td width="20%" align="center">
