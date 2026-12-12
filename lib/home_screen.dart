@@ -84,10 +84,12 @@ class HomeScreen extends StatelessWidget {
                 height: 270,
                 child: ListView.builder(
                   scrollDirection: Axis.horizontal,
+              
 
                   itemCount: 2,
 
                   itemBuilder: (context, item) {
+                
                     return Container(
                       margin: EdgeInsets.only(right: 15),
 
@@ -151,16 +153,16 @@ class HomeScreen extends StatelessWidget {
                                 Spacer(),
 
                                 Container(
+                                
                                   height: 46,
                                   width: 46,
-
                                   decoration: BoxDecoration(
                                     color: Color(0xff53B175),
                                     borderRadius: BorderRadius.circular(17),
                                   ),
-
                                   child: Center(
-                                    child: Icon(Icons.add, color: Colors.white),
+                                    child: Icon(Icons.add, color: Colors.white)
+                                  ,
                                   ),
                                 ),
                               ],

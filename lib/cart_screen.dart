@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'cart_data.dart';
+import 'checkout_screen.dart';
 
 class CartScreen extends StatelessWidget {
   const CartScreen({super.key});
@@ -27,24 +28,35 @@ class CartScreen extends StatelessWidget {
               child: ListView.separated(
                 itemBuilder: (context, index) => productItem(CartDataObject:cartallItems[index]),
                 separatorBuilder: (context, index) =>
-                    Divider(indent: 25.2, endIndent: 25.2),
+              Divider(indent: 25.2, endIndent: 25.2),
                 itemCount: cartallItems.length,
               ),
             ),
-            Container(
-              decoration: BoxDecoration(
-                borderRadius: BorderRadius.circular(19),
-                color: Color(0xff53B175),
-              ),
-              width: 364,
-              height: 67,
-              child: Center(
-                child: Text(
-                  "Go to checkout",
-                  style: TextStyle(
-                    fontSize: 18,
-                    fontWeight: FontWeight(600),
-                    color: Color(0xffFFF9FF),
+            InkWell(
+              onTap: () {
+    showModalBottomSheet(
+      context: context,
+      isScrollControlled: true,
+      backgroundColor: Colors.transparent,
+      barrierColor: Colors.black54,
+      builder: (context) => CheckoutScreen(),
+    );
+  },
+              child: Container(
+                decoration: BoxDecoration(
+                  borderRadius: BorderRadius.circular(19),
+                  color: Color(0xff53B175),
+                ),
+                width: 364,
+                height: 67,
+                child: Center(
+                  child: Text(
+                    "Go to checkout",
+                    style: TextStyle(
+                      fontSize: 18,
+                      fontWeight: FontWeight(600),
+                      color: Color(0xffFFF9FF),
+                    ),
                   ),
                 ),
               ),
@@ -193,7 +205,7 @@ class B_N_Bar extends StatelessWidget {
 
       child: Row(
         mainAxisAlignment: MainAxisAlignment.spaceEvenly,
-        children: const [
+        children:  [
           Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
@@ -227,9 +239,9 @@ class B_N_Bar extends StatelessWidget {
           Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              Icon(Icons.shopping_cart_outlined, size: 26),
+    Icon(Icons.shopping_cart_checkout, size: 26),
               Text(
-                'Cart',
+                'Checkout',
                 style: TextStyle(
                   color: Color(0xff181725),
                   fontSize: 12,
